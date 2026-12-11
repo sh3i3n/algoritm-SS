@@ -1,6 +1,6 @@
 void insert_edge(graph * g, int x, int y, bool dir)
 {
-    edgenode *p = new edgenode[sizeof(edgenode)]; //создаём новое ребро
+    edgenode *p = new edgenode{}; //создаём новое ребро
     p->weight = 0; //инициализируем вес ребра
     p->y = y; //задаём вершину, в которую ведёт ребро 
     p->next = g->edges[x]; //кладём в указатель следующее ребро

@@ -1,4 +1,4 @@
-#include"/home/otec/algoritm-SS/algorithms/7.1graph.cpp"
+#include"7.1graph.cpp"
 bool processed[MAXV + 1]; //обработанные вершины
 bool discovered[MAXV + 1]; //ообнаруженные вершины
 int parent[MAXV + 1];
@@ -25,7 +25,7 @@ void bfs(graph *g, int start)
         p = g->edges[v]; //получаем рёбра вышеобработанной вершины
         while(p != nullptr) //пока рёбра не закончаться, идём по ним и записываем не посещённые 
         {
-            y = p->y; //идём в следующую вершину
+            y = p->y; //получаем номер вершины
             if(!processed[y] || g->directed) //если вершина ещё не посещена или граф не ориентированный
             {
                 process_edge(v, y); //обрабатываем вершины
